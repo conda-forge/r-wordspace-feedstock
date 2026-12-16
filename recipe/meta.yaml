@@ -3,7 +3,7 @@
 
 package:
   name: r-wordspace
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 121efed3eccec88d2f3422553506e3a1f23bd74d3da6143dd9ca8906f9848f5b
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
